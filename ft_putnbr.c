@@ -6,7 +6,7 @@
 /*   By: mleopold <mleopold@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 15:51:45 by mleopold          #+#    #+#             */
-/*   Updated: 2026/12/07 15:57:43 by mleopold         ###   ########.fr       */
+/*   Updated: 2026/12/07 16:42:40 by mleopold         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,9 +25,9 @@ static int	putnbr_rec(long n)
 
 int	ft_putnbr(int n)
 {
-	long nb;
-	int len;
-	
+	long	nb;
+	int		len;
+
 	nb = n;
 	len = 0;
 	if (nb < 0)

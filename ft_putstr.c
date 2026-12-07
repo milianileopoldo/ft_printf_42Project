@@ -6,11 +6,11 @@
 /*   By: mleopold <mleopold@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 12:53:29 by mleopold          #+#    #+#             */
-/*   Updated: 2026/12/07 14:20:54 by mleopold         ###   ########.fr       */
+/*   Updated: 2026/12/07 16:42:57 by mleopold         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-# include "ft_printf.h"
+#include "ft_printf.h"
 
 int	ft_putstr(const char *s)
 {

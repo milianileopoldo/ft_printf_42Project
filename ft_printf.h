@@ -6,7 +6,7 @@
 /*   By: mleopold <mleopold@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 12:54:07 by mleopold          #+#    #+#             */
-/*   Updated: 2026/12/07 15:59:23 by mleopold         ###   ########.fr       */
+/*   Updated: 2026/12/07 16:41:35 by mleopold         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,6 +22,6 @@
 int	ft_putchar(int c);
 int	ft_putstr(const char *s);
 int	ft_putnbr(int n);
-int ft_printf(const char *format, ...);
+int	ft_printf(const char *format, ...);
 
 #endif
