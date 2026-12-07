@@ -6,7 +6,7 @@
 #    By: mleopold <mleopold@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/07 12:53:49 by mleopold          #+#    #+#              #
-#    Updated: 2026/12/07 14:30:04 by mleopold         ###   ########.fr        #
+#    Updated: 2026/12/07 16:29:46 by mleopold         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -17,6 +17,8 @@ CFLAGS = -Wall -Wextra -Werror
 SRCS =ft_printf.c \
 	ft_putchar.c\
 	ft_putstr.c\
+	ft_putnbr.c\
+	ft_strlen.c\
 	
 OBJS = $(SRCS:.c=.o)
 
