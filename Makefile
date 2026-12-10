@@ -19,6 +19,8 @@ SRCS =ft_printf.c \
 	ft_putstr.c\
 	ft_putnbr.c\
 	ft_strlen.c\
+	ft_putnbr_base.c\
+	ft_putptr.c
 	
 OBJS = $(SRCS:.c=.o)
 

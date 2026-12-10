@@ -21,6 +21,16 @@ static int	identify(char specifier, va_list *args)
 		return (ft_putchar(va_arg(*args, int)));
 	else if (specifier == 'd')
 		return (ft_putnbr(va_arg(*args, int)));
+	else if (specifier == 'i')
+		return (ft_putnbr(va_arg(*args, int)));
+	else if (specifier == 'u')
+		return (ft_putnbr_base(va_arg(*args, unsigned long), "0123456789"));
+	else if (specifier == 'p')
+		return (ft_putptr(va_arg(*args, void *)));
+	else if (specifier == 'x')
+		return (ft_putnbr_base(va_arg(*args, unsigned long), "0123456789abcdef"));
+	else if (specifier == 'X')
+		return (ft_putnbr_base(va_arg(*args, unsigned long), "0123456789ABCDEF"));
 	else 
 		return (ft_putchar('%'));
 }
@@ -49,10 +59,15 @@ int	ft_printf(const char *format, ...)
 	return (len);
 }
 
-// int	main()
-// {
-// 	int count;
-// 	count = ft_printf("Hello %d %s %c tapos next line\n", 42, "AbuDhabi", 'A');
-// 	ft_printf("Count is %d", count);
-// 	return(0);
-// }
+int main(void)
+{
+    int count;
+    int number = 42;
+    int *ptr = &number;
+
+    count = ft_printf("%d, %i, %u, %x, %X, %p\n",
+        -42, 42, 42u, 423u, 423u, (void *)ptr);
+
+    ft_printf("Count: %d\n", count);
+    return (0);
+}

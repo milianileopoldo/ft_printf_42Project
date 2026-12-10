@@ -12,15 +12,21 @@
 
 #include "ft_printf.h"
 
-int	putnbr_base(int nb, const char *basestring)
+int ft_putnbr_base(unsigned long nbr, const char *basestr)
 {
-	int base_len;
-	
-	base_len = ft_strlen(basestring);
-	if (base_len > 2)
-		return (0);
-	
-}
+	int len;
+	int base;
 
-// nb % base_len
-// result tells u which index access in your base string
+	len = 0;
+	base = ft_strlen(basestr);
+	if (nbr < (unsigned long)base)
+	{
+		len += ft_putchar(basestr[nbr]);
+	}
+	else
+	{
+		len += ft_putnbr_base(nbr / base, basestr);
+		len += ft_putnbr_base(nbr % base, basestr);
+	}
+	return (len);
+}
