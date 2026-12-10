@@ -6,11 +6,10 @@
 /*   By: mleopold <mleopold@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 13:17:25 by mleopold          #+#    #+#             */
-/*   Updated: 2026/12/07 16:30:21 by mleopold         ###   ########.fr       */
+/*   Updated: 2026/12/10 14:56:08 by mleopold         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
 #include "ft_printf.h"
 
 static int	identify(char specifier, va_list *args)
@@ -24,14 +23,16 @@ static int	identify(char specifier, va_list *args)
 	else if (specifier == 'i')
 		return (ft_putnbr(va_arg(*args, int)));
 	else if (specifier == 'u')
-		return (ft_putnbr_base(va_arg(*args, unsigned long), "0123456789"));
+		return (ft_putnbr_base(va_arg(*args, unsigned int), "0123456789"));
 	else if (specifier == 'p')
 		return (ft_putptr(va_arg(*args, void *)));
 	else if (specifier == 'x')
-		return (ft_putnbr_base(va_arg(*args, unsigned long), "0123456789abcdef"));
+		return (ft_putnbr_base(va_arg(*args, unsigned int),
+				"0123456789abcdef"));
 	else if (specifier == 'X')
-		return (ft_putnbr_base(va_arg(*args, unsigned long), "0123456789ABCDEF"));
-	else 
+		return (ft_putnbr_base(va_arg(*args, unsigned int),
+				"0123456789ABCDEF"));
+	else
 		return (ft_putchar('%'));
 }
 
@@ -59,15 +60,22 @@ int	ft_printf(const char *format, ...)
 	return (len);
 }
 
-int main(void)
-{
-    int count;
-    int number = 42;
-    int *ptr = &number;
-
-    count = ft_printf("%d, %i, %u, %x, %X, %p\n",
-        -42, 42, 42u, 423u, 423u, (void *)ptr);
-
-    ft_printf("Count: %d\n", count);
-    return (0);
-}
+// int main(void)
+// {
+//     int count;
+//     int number;
+//     char *str;
+// 	number = 42;
+// 	str = "Abu Dhabi";
+//     count = ft_printf("Char: %c\n", 'A');
+// 	ft_printf("String: %s\n", str);
+// 	ft_printf("Pointer: %p\n", &str);
+// 	ft_printf("Decimal: %d\n", -42);
+// 	ft_printf("Integer: %i\n", 42);
+// 	ft_printf("Unsigned: %u\n", 42u);
+// 	ft_printf("Hex lowercase: %x\n", 423u);
+// 	ft_printf("Hex uppercase: %X\n", 423u);
+// 	ft_printf("Percent: 100%%\n");
+// 	ft_printf("Count from the first test: %d\n", count);
+// 	return (0);
+// }
